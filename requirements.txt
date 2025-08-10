@@ -1,0 +1,5 @@
+civic-scraper==0.2.11
+beautifulsoup4>=4.12
+requests>=2.31
+
+
